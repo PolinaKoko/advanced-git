@@ -1,1 +1,2 @@
 Раз, раз, разHello again
+Second line in master
